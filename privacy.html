@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách bảo mật Dualody</title>
+<meta name="description" content="Dualody lưu gì trên máy bạn, dữ liệu mua hàng, giọng nói, báo lỗi và số liệu ẩn danh gửi đi đâu, cách tắt và cách xoá dữ liệu.">
+<style>
+:root { --bg:#ffffff; --text:#1E1B2E; --muted:#55555f; --accent:#E4382B; --line:#e4e4ea; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:20px 16px 64px; }
+h1 { font-size:28px; margin:8px 0 4px; }
+h2 { font-size:19px; margin:28px 0 8px; }
+p, li { color:var(--text); }
+.meta { color:var(--muted); font-size:14px; }
+a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Chính sách bảo mật Dualody</h1>
+<p class="meta">Ngày có hiệu lực: 2026-12-11</p>
+
+<p><strong>Tóm tắt.</strong> Dualody không yêu cầu tài khoản và không có quảng cáo. Tiến độ học của bạn được lưu trên máy bạn. Có ba việc gửi dữ liệu ra ngoài. Một là kiểm tra gói Pro: mỗi lần mở ứng dụng, dịch vụ mua hàng (RevenueCat, cùng <span data-ios="Apple" data-android="Google">Apple hoặc Google</span>) nhận mã người dùng ẩn danh và trạng thái gói của bạn. Hai là bước Nói: khi bạn nói, âm thanh đi đến dịch vụ nhận dạng giọng nói của <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> để đổi thành chữ. Bạn có thể bỏ qua bước Nói. Ba là báo lỗi và số liệu ẩn danh: khi ứng dụng gặp lỗi, Sentry nhận báo lỗi kèm loại máy và phiên bản; khi bạn học, PostHog nhận các sự kiện như bắt đầu hay học xong một bài, không kèm tên hay thông tin nào của bạn. Bạn tắt việc này bằng mục "Gửi số liệu ẩn danh" trong Cài đặt.</p>
+
+<p>Chính sách này mô tả cách ứng dụng Dualody (sau đây gọi là "ứng dụng") xử lý thông tin. Nhà phát triển là Dualody Studio. Câu hỏi về chính sách gửi đến dualody.app@gmail.com.</p>
+
+<h2>1. Những gì được lưu trên máy bạn</h2>
+<p>Để theo dõi việc học, ứng dụng lưu các mục sau trên thiết bị của bạn. Chúng tôi không nhận các mục này. Chỉ những sự kiện ẩn danh nói ở mục 6 (như học xong bài số mấy) được gửi đi, nếu bạn không tắt.</p>
+<li>Bài và các phần bài đã hoàn thành, kết quả luyện tập, XP, cấp, chuỗi ngày học, lượt giữ lửa, chương bạn chọn để bắt đầu học, và nhiệm vụ hôm nay (số câu đã nói đúng và số reel đã xem hết trong ngày, nốt nhạc đã nhận).</li>
+<li>Phòng và đồ của bạn: các mốc đã đạt (học xong chương 1, chương 3, cả khoá) và ngày đạt, số nốt nhạc (♪) bạn có, đồ đã sắm cho phòng và tủ đồ, đồ đang bày trong phòng và đang mặc.</li>
+<li>Bộ từ Ôn từ: những từ bạn tự chọn thêm vào để ôn, và lịch ôn của từng từ (lần ôn gần nhất, khi nào ôn tiếp, bạn nhớ hay chưa nhớ).</li>
+<li>Tên gọi: tên bạn đặt cho bạn đồng hành, và tên bạn muốn được gọi nếu bạn nhập. Hai tên này chỉ dùng để hiện trong ứng dụng và trong thông báo nhắc học đặt ngay trên máy bạn. Chúng tôi không thu thập và không gửi chúng đi đâu.</li>
+<li>Những reel bạn đã xem hết.</li>
+<li>Cài đặt (hiện pinyin, âm thanh hiệu ứng, rung khi chạm, cách hiện thẻ khi ôn từ, gửi số liệu ẩn danh) và giờ nhắc học.</li>
+<li>Câu trả lời của bạn lúc mới vào ứng dụng: bạn học để làm gì, mỗi ngày học bao lâu, và cách học bạn chọn.</li>
+<li>Một mã ngẫu nhiên tạo lần đầu bạn mở ứng dụng. Mã này chỉ nằm trên máy này và không được gửi đi đâu. Mã ngẫu nhiên mà Sentry và PostHog dùng là mã riêng của họ, nói ở mục 6.</li>
+
+<h2>2. Những gì chúng tôi không thu thập</h2>
+<li>Không tài khoản, không đăng nhập. Chúng tôi không thu thập tên (tên gọi bạn nhập chỉ nằm trên máy bạn), email, số điện thoại hay ngày sinh.</li>
+<li>Không vị trí, danh bạ, ảnh, file.</li>
+<li>Không lưu bản ghi âm giọng nói của bạn. Micro chỉ dùng ở bước "Nói", như mục 3 mô tả.</li>
+<li>Không quảng cáo và không theo dõi bạn trên ứng dụng hoặc trang web của công ty khác. Báo lỗi và số liệu ẩn danh (mục 6) không gắn với danh tính của bạn và không dùng cho quảng cáo.</li>
+
+<h2>3. Bước Nói và nhận dạng giọng nói</h2>
+<p>Ở bước "Nói", micro tự bật sau câu mẫu, hoặc khi bạn bấm nút nói. Khi bạn nói, âm thanh được gửi đến dịch vụ nhận dạng giọng nói của <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> để đổi thành chữ, rồi ứng dụng so chữ đó với câu mẫu. Việc này chạy trên máy chủ của họ, không chỉ trên máy bạn, và theo chính sách bảo mật của họ. Dualody không lưu bản ghi âm, và âm thanh không đi qua máy chủ nào của chúng tôi.</p>
+<p>Bạn có thể bỏ qua bước này: chọn "Không tiện nói", hoặc không cho phép dùng micro. Bài vẫn học bình thường và bạn tự kiểm tra câu mình nói.</p>
+
+<h2>4. Mua hàng và gói Pro</h2>
+<p>Gói Pro được bán qua <span data-ios="App Store" data-android="CH Play">App Store hoặc CH Play</span>, dưới hai hình thức: gói đăng ký tự gia hạn theo tháng (gói tháng) và gói mua một lần (trọn đời). <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> xử lý thanh toán và giữ thông tin thẻ của bạn. Chúng tôi không nhận số thẻ hay địa chỉ thanh toán.</p>
+<p>Để biết gói Pro còn hiệu lực và khôi phục trên máy mới, ứng dụng dùng RevenueCat. Việc kiểm tra này chạy mỗi lần bạn mở ứng dụng, kể cả khi bạn chưa mua gì. RevenueCat nhận mã người dùng ẩn danh do SDK của họ tạo (không phải tên hay email của bạn), lịch sử mua và trạng thái gói. RevenueCat không nhận tiến độ học của bạn.</p>
+
+<h2>5. Nhắc học</h2>
+<p>Nếu bạn bật nhắc học, ứng dụng đặt lịch thông báo ngay trên máy bạn. Chúng tôi không có máy chủ thông báo và không thu thập mã đẩy thông báo. Bạn có thể tắt nhắc trong ứng dụng hoặc trong cài đặt của điện thoại.</p>
+
+<h2>6. Báo lỗi và số liệu ẩn danh</h2>
+<p>Để sửa lỗi và biết bài học nào cần làm tốt hơn, bản Dualody tải từ <span data-ios="App Store" data-android="CH Play">App Store hoặc CH Play</span> gửi hai loại số liệu dưới đây, trừ khi bạn tắt chúng. Cả hai không kèm tên bạn, tên bạn đặt cho bạn đồng hành, chữ bạn nhập, giọng nói, email hay vị trí.</p>
+<li>Báo lỗi, qua Sentry. Khi ứng dụng gặp lỗi hoặc tắt đột ngột: nội dung lỗi và chỗ xảy ra lỗi trong mã, loại máy, hệ điều hành và phiên bản của nó, phiên bản ứng dụng, tên màn hình đang mở (ví dụ màn hình bài học, không phải nội dung trên đó), và mỗi lần dùng ứng dụng có gặp lỗi hay không. Sentry không chụp màn hình và không ghi lại chữ trên màn hình hay chữ bạn gõ; báo lỗi chỉ kèm vài sự kiện của hệ thống trước lúc lỗi (ví dụ ứng dụng vừa được mở hay vừa chạy nền) và loại nút vừa được chạm, không kèm chữ trên nút. Báo lỗi được xử lý trên máy chủ của Sentry ở Đức, không lưu địa chỉ IP, và được giữ tối đa 90 ngày.</li>
+<li>Số liệu dùng ứng dụng, qua PostHog. Các sự kiện như bắt đầu hoặc học xong một phần hay một bài (số bài, XP, độ chính xác), màn hình bạn mở (tên màn hình), xem reel, ôn từ, nhận nốt nhạc, sắm đồ cho phòng, lựa chọn của bạn lúc mới vào ứng dụng (học để làm gì, mỗi ngày học bao lâu, chương bắt đầu), việc đổi tên bạn đồng hành (chỉ độ dài của tên, không có tên), mở trang gói Pro và gói bạn chọn mua (không có thông tin thanh toán), lúc cài, mở và rời ứng dụng. Kèm theo là loại máy, hệ điều hành, phiên bản ứng dụng và một mã ngẫu nhiên PostHog tạo trên máy bạn. Mã này không gắn với tên, email hay tài khoản nào. Số liệu được xử lý trên máy chủ của PostHog ở Frankfurt (Đức), không lưu địa chỉ IP, không suy ra vị trí, và được giữ tối đa 2 năm.</li>
+<p>Bạn có thể tắt cả hai bất cứ lúc nào: vào Cài đặt, mục "Pháp lý và hỗ trợ", bỏ chọn "Gửi số liệu ẩn danh". Tắt là dừng ngay, và các lần mở ứng dụng sau đó cũng không gửi gì, cho đến khi bạn bật lại. Việc học, mua gói Pro và mọi tính năng khác vẫn như cũ.</p>
+
+<h2>7. Dùng mạng</h2>
+<p>Bài hát, giọng đọc và chữ đều nằm trong ứng dụng, nên học không cần mạng. Ứng dụng chỉ dùng mạng để kiểm tra gói Pro (mỗi lần mở ứng dụng), để mua hoặc khôi phục, để nhận dạng giọng nói ở bước Nói, và để gửi báo lỗi và số liệu ẩn danh nếu bạn không tắt (mục 6).</p>
+
+<h2>8. Sao lưu</h2>
+<p><span data-ios="Apple (iCloud)" data-android="Google">Apple (iCloud) hoặc Google</span> có thể sao lưu dữ liệu ứng dụng theo cài đặt sao lưu của bạn. Các bản sao lưu này do bạn và <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> kiểm soát.</p>
+
+<h2>9. Trẻ em</h2>
+<p>Dualody không nhắm tới trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin của trẻ. Nếu bạn cho rằng trẻ đã gửi thông tin cho chúng tôi, hãy viết đến dualody.app@gmail.com.</p>
+
+<h2>10. Lựa chọn của bạn</h2>
+<li>Trên máy: xoá ứng dụng, hoặc xoá dữ liệu của ứng dụng trong cài đặt của điện thoại. Việc này xoá cả bộ từ Ôn từ và không huỷ gói Pro.</li>
+<li>Gói tháng: huỷ trong <span data-ios="cài đặt Apple ID" data-android="ứng dụng CH Play">cài đặt Apple ID hoặc Google Play</span>. Gói trọn đời chỉ trả một lần nên không cần huỷ.</li>
+<li>Micro: bạn có thể tắt quyền micro của Dualody trong cài đặt của điện thoại bất cứ lúc nào.</li>
+<li>Báo lỗi và số liệu ẩn danh: bỏ chọn "Gửi số liệu ẩn danh" trong Cài đặt của ứng dụng (mục 6). Vì số liệu này không gắn với tên hay tài khoản nào, chúng tôi không tìm ra được số liệu của riêng bạn để xoá. Chúng tự xoá khi hết thời gian giữ ở mục 6.</li>
+
+<h2>11. Bảo mật</h2>
+<p>Dữ liệu trên máy được lưu trong vùng riêng của ứng dụng. Kết nối với cửa hàng, RevenueCat, Sentry và PostHog được mã hoá (HTTPS). Không có hệ thống nào an toàn tuyệt đối.</p>
+
+<h2>12. Thay đổi</h2>
+<p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày có hiệu lực ở trên.</p>
+
+<h2>13. Liên hệ</h2>
+<p>Dualody Studio<br>Email: dualody.app@gmail.com<br>Website: https://dualody.app</p>
+<p>Dualody không liên kết với <span data-ios="Apple" data-android="Google">Apple, Google</span>, RevenueCat, Sentry hay PostHog.</p>
+</main>
+</body>
+</html>
