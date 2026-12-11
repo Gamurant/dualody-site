@@ -22,7 +22,7 @@ a { color:var(--accent); }
 <h1>Chính sách bảo mật Dualody</h1>
 <p class="meta">Ngày có hiệu lực: 2026-12-11</p>
 
-<p><strong>Tóm tắt.</strong> Dualody không yêu cầu tài khoản và không có quảng cáo. Tiến độ học của bạn được lưu trên máy bạn. Có ba việc gửi dữ liệu ra ngoài. Một là kiểm tra gói Pro: mỗi lần mở ứng dụng, dịch vụ mua hàng (RevenueCat, cùng <span data-ios="Apple" data-android="Google">Apple hoặc Google</span>) nhận mã người dùng ẩn danh và trạng thái gói của bạn. Hai là bước Nói: khi bạn nói, âm thanh đi đến dịch vụ nhận dạng giọng nói của <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> để đổi thành chữ. Bạn có thể bỏ qua bước Nói. Ba là báo lỗi và số liệu ẩn danh: khi ứng dụng gặp lỗi, Sentry nhận báo lỗi kèm loại máy và phiên bản; khi bạn học, PostHog nhận các sự kiện như bắt đầu hay học xong một bài, không kèm tên hay thông tin nào của bạn. Bạn tắt việc này bằng mục "Gửi số liệu ẩn danh" trong Cài đặt.</p>
+<p><strong>Tóm tắt.</strong> Dualody không yêu cầu tài khoản và không có quảng cáo. Tiến độ học của bạn được lưu trên máy bạn. Có bốn việc gửi dữ liệu ra ngoài. Một là kiểm tra gói Pro: mỗi lần mở ứng dụng, dịch vụ mua hàng (RevenueCat, cùng <span data-ios="Apple" data-android="Google">Apple hoặc Google</span>) nhận mã người dùng ẩn danh và trạng thái gói của bạn. Hai là bước Nói: khi bạn nói, âm thanh đi đến dịch vụ nhận dạng giọng nói của <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> để đổi thành chữ. Bạn có thể bỏ qua bước Nói. Ba là báo lỗi và số liệu ẩn danh: khi ứng dụng gặp lỗi, Sentry nhận báo lỗi kèm loại máy và phiên bản; khi bạn học, PostHog nhận các sự kiện như bắt đầu hay học xong một bài, không kèm tên hay thông tin nào của bạn. Bạn tắt việc này bằng mục "Gửi số liệu ẩn danh" trong Cài đặt. Bốn là bản cập nhật nội dung: mỗi lần mở ứng dụng, máy chủ cập nhật của Expo nhận phiên bản ứng dụng và một mã ngẫu nhiên của lần cài này, để gửi bản sửa lỗi hay bài mới nếu có.</p>
 
 <p>Chính sách này mô tả cách ứng dụng Dualody (sau đây gọi là "ứng dụng") xử lý thông tin. Nhà phát triển là Dualody Studio. Câu hỏi về chính sách gửi đến dualody.app@gmail.com.</p>
 
@@ -35,7 +35,7 @@ a { color:var(--accent); }
 <li>Những reel bạn đã xem hết.</li>
 <li>Cài đặt (hiện pinyin, âm thanh hiệu ứng, rung khi chạm, cách hiện thẻ khi ôn từ, gửi số liệu ẩn danh) và giờ nhắc học.</li>
 <li>Câu trả lời của bạn lúc mới vào ứng dụng: bạn học để làm gì, mỗi ngày học bao lâu, và cách học bạn chọn.</li>
-<li>Một mã ngẫu nhiên tạo lần đầu bạn mở ứng dụng. Mã này chỉ nằm trên máy này và không được gửi đi đâu. Mã ngẫu nhiên mà Sentry và PostHog dùng là mã riêng của họ, nói ở mục 6.</li>
+<li>Một mã ngẫu nhiên tạo lần đầu bạn mở ứng dụng. Mã này chỉ nằm trên máy này và không được gửi đi đâu. Mã ngẫu nhiên mà Sentry và PostHog dùng là mã riêng của họ, nói ở mục 6; mã của Expo nói ở mục 7.</li>
 
 <h2>2. Những gì chúng tôi không thu thập</h2>
 <li>Không tài khoản, không đăng nhập. Chúng tôi không thu thập tên (tên gọi bạn nhập chỉ nằm trên máy bạn), email, số điện thoại hay ngày sinh.</li>
@@ -60,30 +60,35 @@ a { color:var(--accent); }
 <li>Số liệu dùng ứng dụng, qua PostHog. Các sự kiện như bắt đầu hoặc học xong một phần hay một bài (số bài, XP, độ chính xác), màn hình bạn mở (tên màn hình), xem reel, ôn từ, nhận nốt nhạc, sắm đồ cho phòng, lựa chọn của bạn lúc mới vào ứng dụng (học để làm gì, mỗi ngày học bao lâu, chương bắt đầu), việc đổi tên bạn đồng hành (chỉ độ dài của tên, không có tên), mở trang gói Pro và gói bạn chọn mua (không có thông tin thanh toán), lúc cài, mở và rời ứng dụng. Kèm theo là loại máy, hệ điều hành, phiên bản ứng dụng và một mã ngẫu nhiên PostHog tạo trên máy bạn. Mã này không gắn với tên, email hay tài khoản nào. Số liệu được xử lý trên máy chủ của PostHog ở Frankfurt (Đức), không lưu địa chỉ IP, không suy ra vị trí, và được giữ tối đa 2 năm.</li>
 <p>Bạn có thể tắt cả hai bất cứ lúc nào: vào Cài đặt, mục "Pháp lý và hỗ trợ", bỏ chọn "Gửi số liệu ẩn danh". Tắt là dừng ngay, và các lần mở ứng dụng sau đó cũng không gửi gì, cho đến khi bạn bật lại. Việc học, mua gói Pro và mọi tính năng khác vẫn như cũ.</p>
 
-<h2>7. Dùng mạng</h2>
-<p>Bài hát, giọng đọc và chữ đều nằm trong ứng dụng, nên học không cần mạng. Ứng dụng chỉ dùng mạng để kiểm tra gói Pro (mỗi lần mở ứng dụng), để mua hoặc khôi phục, để nhận dạng giọng nói ở bước Nói, và để gửi báo lỗi và số liệu ẩn danh nếu bạn không tắt (mục 6).</p>
+<h2>7. Bản cập nhật nội dung</h2>
+<p>Để sửa lỗi và thêm bài mà bạn không phải tải lại ứng dụng từ <span data-ios="App Store" data-android="CH Play">App Store hoặc CH Play</span>, mỗi lần mở, ứng dụng hỏi máy chủ cập nhật của Expo (công ty làm công cụ xây dựng ứng dụng này) xem có bản cập nhật mới không, và tải về nếu có. Yêu cầu này kèm hệ điều hành của máy, phiên bản ứng dụng, mã của bản cập nhật đang chạy, và một mã ngẫu nhiên tạo trên máy cho lần cài này. Nếu một bản cập nhật không mở được, lần hỏi sau kèm mã của bản đó, và một lần duy nhất nội dung lỗi đã làm ứng dụng không mở được. Như mọi kết nối mạng, máy chủ cũng thấy địa chỉ IP của máy.</p>
+<p>Expo lưu mã ngẫu nhiên và địa chỉ IP cùng mỗi yêu cầu, để đếm số máy đã cài và số lần cập nhật lỗi; nội dung lỗi chỉ nằm trong nhật ký và bị xoá sau ba ngày. Mã ngẫu nhiên không gắn với tên, email hay tài khoản nào. Expo xử lý dữ liệu này thay mặt chúng tôi, không dùng nó cho quảng cáo và không chia sẻ cho bên mua bán dữ liệu. Việc hỏi bản cập nhật là một phần của ứng dụng, nên mục "Gửi số liệu ẩn danh" không tắt nó. Không có mạng thì ứng dụng chạy bản đang có.</p>
 
-<h2>8. Sao lưu</h2>
+<h2>8. Dùng mạng</h2>
+<p>Bài hát, giọng đọc và chữ đều nằm trong ứng dụng, nên học không cần mạng. Ứng dụng chỉ dùng mạng để kiểm tra gói Pro (mỗi lần mở ứng dụng), để mua hoặc khôi phục, để nhận dạng giọng nói ở bước Nói, để gửi báo lỗi và số liệu ẩn danh nếu bạn không tắt (mục 6), và để hỏi bản cập nhật nội dung (mỗi lần mở ứng dụng, mục 7).</p>
+
+<h2>9. Sao lưu</h2>
 <p><span data-ios="Apple (iCloud)" data-android="Google">Apple (iCloud) hoặc Google</span> có thể sao lưu dữ liệu ứng dụng theo cài đặt sao lưu của bạn. Các bản sao lưu này do bạn và <span data-ios="Apple" data-android="Google">Apple hoặc Google</span> kiểm soát.</p>
 
-<h2>9. Trẻ em</h2>
+<h2>10. Trẻ em</h2>
 <p>Dualody không nhắm tới trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin của trẻ. Nếu bạn cho rằng trẻ đã gửi thông tin cho chúng tôi, hãy viết đến dualody.app@gmail.com.</p>
 
-<h2>10. Lựa chọn của bạn</h2>
+<h2>11. Lựa chọn của bạn</h2>
 <li>Trên máy: xoá ứng dụng, hoặc xoá dữ liệu của ứng dụng trong cài đặt của điện thoại. Việc này xoá cả bộ từ Ôn từ và không huỷ gói Pro.</li>
 <li>Gói tháng: huỷ trong <span data-ios="cài đặt Apple ID" data-android="ứng dụng CH Play">cài đặt Apple ID hoặc Google Play</span>. Gói trọn đời chỉ trả một lần nên không cần huỷ.</li>
 <li>Micro: bạn có thể tắt quyền micro của Dualody trong cài đặt của điện thoại bất cứ lúc nào.</li>
 <li>Báo lỗi và số liệu ẩn danh: bỏ chọn "Gửi số liệu ẩn danh" trong Cài đặt của ứng dụng (mục 6). Vì số liệu này không gắn với tên hay tài khoản nào, chúng tôi không tìm ra được số liệu của riêng bạn để xoá. Chúng tự xoá khi hết thời gian giữ ở mục 6.</li>
+<li>Bản cập nhật nội dung: việc hỏi bản cập nhật không tắt được trong ứng dụng (mục 7). Vì mã ngẫu nhiên của Expo không gắn với tên hay tài khoản nào, chúng tôi không tìm ra được bản ghi của riêng bạn để xoá.</li>
 
-<h2>11. Bảo mật</h2>
-<p>Dữ liệu trên máy được lưu trong vùng riêng của ứng dụng. Kết nối với cửa hàng, RevenueCat, Sentry và PostHog được mã hoá (HTTPS). Không có hệ thống nào an toàn tuyệt đối.</p>
+<h2>12. Bảo mật</h2>
+<p>Dữ liệu trên máy được lưu trong vùng riêng của ứng dụng. Kết nối với cửa hàng, RevenueCat, Sentry, PostHog và Expo được mã hoá (HTTPS). Không có hệ thống nào an toàn tuyệt đối.</p>
 
-<h2>12. Thay đổi</h2>
+<h2>13. Thay đổi</h2>
 <p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày có hiệu lực ở trên.</p>
 
-<h2>13. Liên hệ</h2>
+<h2>14. Liên hệ</h2>
 <p>Dualody Studio<br>Email: dualody.app@gmail.com<br>Website: https://dualody.app</p>
-<p>Dualody không liên kết với <span data-ios="Apple" data-android="Google">Apple, Google</span>, RevenueCat, Sentry hay PostHog.</p>
+<p>Dualody không liên kết với <span data-ios="Apple" data-android="Google">Apple, Google</span>, RevenueCat, Sentry, PostHog hay Expo.</p>
 </main>
 </body>
 </html>
