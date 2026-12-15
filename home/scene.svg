@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 490" fill="none" stroke="#592e1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="sky" d="M65 315C60 181 164 56 301 55c147-2 232 110 235 236 1 77-45 118-131 127H199Q79 407 65 315"/>
+    <clipPath id="window"><use href="#sky"/></clipPath>
+    <g id="flower">
+      <path fill="#fffbed" d="M-5-7c-6-20 17-20 11-1 17-13 24 9 6 10 17 10-2 24-8 7-3 20-23 8-10-5-19 6-20-17 1-11Z"/>
+      <circle r="5" fill="#ffbe47"/>
+    </g>
+    <path id="star" fill="#ffce59" d="M0-18Q2-3 14 0Q3 3 0 18Q-2 4-14 0Q-2-3 0-18Z"/>
+    <path id="cloud" fill="#fffdf5" d="M3 42C-5 29 6 17 21 19 23-9 69-12 74 17 85 9 100 17 100 29Q117 27 118 42Z"/>
+    <path id="note" d="M0 4v-40q1-5 6-5l27-3q6-1 6 4v39c4 15-19 20-22 10-3-8 6-14 14-13v-26L8-25V4c1 14-20 17-22 7Q-16 0 0 4Z"/>
+  </defs>
+  <use href="#sky" fill="#badeec" stroke="none"/>
+  <g clip-path="url(#window)" stroke="none">
+    <circle cx="416" cy="154" r="55" fill="#ffda76"/>
+    <path fill="#f3f8e7" d="M27 247q12-54 43-48 23-53 72-26 36-26 64 21l8 83H20Zm320-28q20-72 89-35 16-37 53-13 29-15 62 24v75H319Z"/>
+    <path fill="#87bdab" d="M22 328q42-70 77-84c26-12 26-78 57-75 45 1 24 100 121 111l141 41c18-79 38-122 62-122 33 0 20 51 82 86v171H15Z"/>
+    <path fill="#61a48b" d="M53 331q6-111 38-101c19 3 6 46 49 61 32 11 47-56 85-50l130 45q49 49 90 3c75-81 73 2 124-43v159H16Z"/>
+  </g>
+  <use href="#cloud" transform="translate(38 142) scale(1.04 .96)"/>
+  <use href="#cloud" transform="translate(444 133) scale(.94 .85)"/>
+  <path fill="#aace80" d="M100 385c-67-4-89-70-43-69-21-51 43-67 57-28 17-26 53-6 47 14l275 30q-2-55 29-47c-2-34 58-39 57 10 48-17 55 42 23 51 3 32-36 57-80 53Z"/>
+  <path fill="#82b873" d="M184 396q-30-121-72-72c-34-24-62 5-43 39q-44-17-35 21 19 29 134 29l264 1q119 8 128-31c1-36-32-29-43-18 7-35-32-57-57-25q-34-51-77 39Z"/>
+  <path d="M81 317q-2-14-12-18m11 15q0-8 9-12m425 24 5-12m-4 10-4-7M43 414l15 1m477-7h16" stroke-width="3"/>
+  <use href="#flower" transform="translate(113 355) rotate(16) scale(1.1)"/>
+  <use href="#flower" transform="translate(491 350) rotate(-11)"/>
+  <use href="#flower" transform="translate(525 381) scale(.64)"/>
+  <use href="#note" transform="translate(116 99) rotate(-17) scale(1.18)" fill="#ee795c"/>
+  <use href="#note" transform="translate(504 229) rotate(15) scale(1.06)" fill="#7db8e3"/>
+  <path fill="#ffbf4c" d="M415 72c-2-9 8-15 15-11l9-36q1-4 6 0 4 11 16 16c8 3 2 18-5 14l-11-7-6 26c-4 13-23 9-24-2Z"/>
+  <path fill="#ffcf68" d="m53 262-7-31q0-4 4-2 6 5 15 5c10-1 8 13-2 12l-7-1 4 18c4 12-13 17-16 9q-3-7 9-10Z"/>
+  <use href="#star" transform="translate(201 44) scale(.86)"/>
+  <use href="#star" transform="translate(561 242) scale(.68)"/>
+  <use href="#star" transform="translate(139 232) scale(.64)"/>
+  <use href="#star" transform="translate(512 93) scale(.68)"/>
+  <path d="m22 130-8-6m30-12-4-12m508 183 12-6m-4 21 15-1" stroke-width="5"/>
+</svg>

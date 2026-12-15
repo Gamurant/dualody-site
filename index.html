@@ -1,32 +1,198 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dualody: học tiếng Trung qua bài hát song ngữ</title>
-<meta name="description" content="Dualody dạy tiếng Trung cho người Việt qua những bài hát song ngữ: mỗi câu hát tiếng Việt, rồi cùng câu đó bằng tiếng Trung.">
-<style>
-:root { --bg:#ffffff; --text:#1E1B2E; --muted:#55555f; --accent:#E4382B; --line:#e4e4ea; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-main { max-width:720px; margin:0 auto; padding:20px 16px 64px; }
-h1 { font-size:28px; margin:8px 0 4px; }
-.meta { color:var(--muted); font-size:14px; }
-a { color:var(--accent); }
-li { margin:6px 0; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dualody – Học tiếng Trung qua bài hát song ngữ Việt – Trung</title>
+  <meta name="description" content="Nghe thử bài hát Việt – Trung cùng capybara. Học tiếng Trung qua 90 bài hát có pinyin, luyện nói và ôn từ. Tải Dualody để học miễn phí 5 bài đầu.">
+  <meta name="theme-color" content="#fff9ed">
+  <meta name="apple-itunes-app" content="app-id=6845644895">
+  <link rel="canonical" href="https://dualody.app/">
+  <meta property="og:url" content="https://dualody.app/">
+  <meta property="og:title" content="Dualody – Học tiếng Trung qua bài hát">
+  <meta property="og:description" content="Nghe từng câu bằng tiếng Việt, rồi hát lại bằng tiếng Trung. Học miễn phí trọn chương đầu với capybara.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:image" content="https://dualody.app/home/icon.png">
+  <link rel="icon" href="home/icon.png">
+  <link rel="apple-touch-icon" href="home/icon.png">
+  <link rel="stylesheet" href="home/site.css">
+  <script src="home/site.js" defer></script>
 </head>
-<body>
-<main>
-<h1>Dualody</h1>
-<p>Học tiếng Trung qua những bài hát song ngữ. Mỗi câu hát tiếng Việt, rồi cùng câu đó bằng tiếng Trung, do cùng một giọng hát. Mỗi bài hát là một bài học.</p>
-<p>Sắp có trên <span data-ios="App Store" data-android="CH Play">App Store và CH Play</span>.</p>
-<ul>
-<li><a href="/support">Trợ giúp</a></li>
-<li><a href="/privacy">Chính sách bảo mật</a></li>
-<li><a href="/terms">Điều khoản sử dụng</a></li>
-</ul>
-<p class="meta">Dualody Studio · Email: dualody.app@gmail.com</p>
-</main>
+<body id="dau-trang">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.06 12.54c.03 3.47 3.05 4.63 3.08 4.65-.03.08-.49 1.67-1.59 3.3-.95 1.4-1.94 2.78-3.5 2.81-1.52.03-2.02-.91-3.78-.91s-2.32.88-3.76.94c-1.5.05-2.65-1.5-3.61-2.9C1.94 17.57.44 12.36 2.46 8.86c1-1.74 2.79-2.84 4.73-2.87 1.47-.03 2.87.99 3.78.99.89 0 2.6-1.22 4.4-1.04.75.03 2.87.3 4.24 2.32-.11.07-2.58 1.51-2.55 4.28ZM14.18 4.1C15 3.1 15.57 1.69 15.42.3c-1.2.05-2.65.8-3.51 1.81-.77.88-1.44 2.31-1.25 3.66 1.34.1 2.7-.68 3.52-1.67Z"/></symbol>
+    <symbol id="play-store" viewBox="0 0 32 34"><path fill="#36a6ed" d="M2 1 18 17 2 33Q1 32 1 30V4Q1 2 2 1Z"/><path fill="#27ae67" d="M2 1Q3 0 6 1.5L24 12 18 18Z"/><path fill="#eb4a46" d="M2 33Q3 34 6 32.5L24 22 18 16Z"/><path fill="#f8b815" d="m18 17 5-5.6 7 4q2.3 1.6 0 3.2l-7 4Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#477047"/><path d="m5 10 3 3 6-6" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#dau-trang"><img src="home/icon.png" width="48" height="48" alt="">Dualody</a>
+    <nav aria-label="Trong trang"><a href="#cach-hoc">Cách học</a><a href="#kho-nhac">Kho bài hát</a><a href="#hoi-dap">Hỏi đáp</a></nav>
+    <a class="download" href="#tai"><svg aria-hidden="true"><use href="#download"/></svg>Tải ứng dụng</a>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">Học tiếng Trung<br><span>qua bài hát<svg aria-hidden="true" viewBox="0 0 355 23"><path fill="currentColor" d="M2 16Q112-7 314 6Q356 9 353 15Q351 17 331 15Q148 5 7 21Q-1 22 2 16Z"/></svg></span></h1>
+        <p>Bạn nghe một câu tiếng Việt, rồi nghe cùng giọng ca ấy hát lại bằng tiếng Trung. Thử hát theo cùng capybara nhé!</p>
+        <div class="stores">
+    <a class="apple" href="https://apps.apple.com/vn/app/id6845644895"><svg aria-hidden="true"><use href="#apple"/></svg><span>Tải về trên<strong>App Store</strong></span></a>
+    <span class="google">
+      <svg aria-hidden="true"><use href="#play-store"/></svg><span>Sắp có trên<strong>Google Play</strong></span>
+    </span>
+  </div>
+        <div class="free"><svg aria-hidden="true"><use href="#tick"/></svg>Miễn phí 5 bài đầu<span>·</span>Không quảng cáo</div>
+      </div>
+      <div class="stage" role="group" aria-label="Nghe thử các bài hát trong chương đầu">
+        <img class="landscape" src="home/scene.svg" alt="" fetchpriority="high">
+        <img class="singer" src="home/invite.png" alt="Capybara cầm micro hát" fetchpriority="high">
+        <div class="player" hidden>
+          <div class="lyric" hidden><b lang="zh-Hans"></b><span class="py"></span><span class="vi"></span></div>
+          <button class="play" aria-label="Nghe thử" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M8 5Q8 2 11 4L28 14Q31 16 28 18L11 28Q8 30 8 27Z"/></svg></button>
+          <div class="track">
+            <div class="track-info"><strong aria-live="polite">Xin chào</strong><span class="time"></span></div>
+            <div class="wave"><div class="bars" aria-hidden="true"></div><input type="range" min="0" value="0" step="0.1" aria-label="Tua bài hát"></div>
+          </div>
+          <button class="next" aria-label="Bài tiếp theo" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4 6Q4 3 7 5L21 14Q24 16 21 18L7 27Q4 29 4 26Z"/><rect fill="currentColor" x="23" y="5" width="5" height="22" rx="2"/></svg></button>
+          <span class="hint">Nghe thử 3 bài<svg viewBox="0 0 70 43" aria-hidden="true"><path d="M3 27Q30 50 66 6M49 8l17-3-2 17" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <small role="status"></small>
+        </div>
+        <audio controls preload="none" src="home/dt-01.mp3" aria-label="Nghe thử bài Xin chào"></audio>
+      </div>
+    </section>
+    <div class="numbers">
+      <ul class="wrap">
+        <li><img src="home/tai-nghe.png" alt=""><span><b>90</b>bài hát song ngữ</span></li>
+        <li><img src="home/disc.svg" alt=""><span><b>18</b>album theo chủ đề</span></li>
+        <li><img src="home/book.svg" alt=""><span><b>347</b>từ vựng</span></li>
+      </ul>
+    </div>
+    <section class="how wrap" id="cach-hoc">
+      <h2>Mỗi bài hát là một bài học</h2>
+      <div class="lesson">
+        <div class="phone"><img loading="lazy" src="home/nghe.webp" alt="Màn hình nghe theo bài Mình là ai? trong Dualody"></div>
+        <div class="steps">
+          <details name="steps" open data-screen="nghe" data-alt="Màn hình nghe theo bài Mình là ai? trong Dualody">
+            <summary>Nghe từng câu</summary>
+            <p>Nghe câu tiếng Việt trước để hiểu nghĩa. Khi câu tiếng Trung vang lên, bạn có thể nhìn màu của từng âm trong pinyin để nhận ra thanh điệu.</p>
+          </details>
+          <details name="steps" data-screen="hieu" data-alt="Bài tập chọn nghĩa tiếng Việt của câu vừa nghe">
+            <summary>Hiểu nghĩa và nói thử</summary>
+            <p>Chạm vào từ để nghe cách đọc, rồi chọn nghĩa đúng cho cả câu. Bạn có thể nói theo câu mẫu để kiểm tra hoặc bỏ qua nếu đang ở chỗ đông người.</p>
+          </details>
+          <details name="steps" data-screen="on" data-alt="Thẻ ôn từ có ví dụ trích từ bài hát">
+            <summary>Hát cả bài và ôn từ</summary>
+            <p>Hát liền mạch những câu vừa học rồi làm vài câu kiểm tra. Lưu những từ bạn muốn nhớ vào Ôn từ để Dualody nhắc bạn ôn lại.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="library" id="kho-nhac">
+      <div class="wrap">
+        <h2>Hôm nay bạn muốn hát gì?</h2>
+        <p>Chọn một album để xem tên và số bài. Trong Dualody, bạn có thể bấm nút # ở trang Học rồi nhập số để tìm đúng bài.</p>
+        <ul class="albums" id="albums"><li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/chao-nhau.png" alt=""></span>Làm quen</summary>
+      <div class="songs"><ol aria-label="Làm quen"><li><span>#1</span>Xin chào<button type="button" hidden data-sample="dt-01" aria-label="Nghe thử Xin chào">Nghe thử</button></li><li><span>#2</span>Cảm ơn</li><li><span>#3</span>Mình là ai?<button type="button" hidden data-sample="dt-03" aria-label="Nghe thử Mình là ai?">Nghe thử</button></li><li><span>#4</span>Mình thích</li><li><span>#5</span>Mình muốn<button type="button" hidden data-sample="dt-05" aria-label="Nghe thử Mình muốn">Nghe thử</button></li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/an-uong.png" alt=""></span>Ăn uống</summary>
+      <div class="songs"><ol aria-label="Ăn uống"><li><span>#6</span>Mình đói rồi</li><li><span>#7</span>Ăn gì cũng được</li><li><span>#8</span>Một ly trà sữa</li><li><span>#9</span>Ngon quá!</li><li><span>#10</span>Mình mời bạn</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/con-so.png" alt=""></span>Con số</summary>
+      <div class="songs"><ol aria-label="Con số"><li><span>#11</span>Một, hai, ba</li><li><span>#12</span>Bao nhiêu tiền?</li><li><span>#13</span>Bạn đang ở đâu?</li><li><span>#14</span>Hôm nay thứ Hai</li><li><span>#15</span>Số điện thoại</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/mua-sam.png" alt=""></span>Mua sắm</summary>
+      <div class="songs"><ol aria-label="Mua sắm"><li><span>#16</span>Mình xem thôi</li><li><span>#17</span>Bớt chút đi</li><li><span>#18</span>Có màu đen không?</li><li><span>#19</span>Quét mã được không?</li><li><span>#20</span>Đi siêu thị</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/di-lai.png" alt=""></span>Đi lại</summary>
+      <div class="songs"><ol aria-label="Đi lại"><li><span>#21</span>Siêu thị ở đâu?</li><li><span>#22</span>Đi thẳng, rẽ trái</li><li><span>#23</span>Rốt cuộc đi đâu?</li><li><span>#24</span>Giúp mình với</li><li><span>#25</span>Mình bị lạc rồi</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/cam-xuc.png" alt=""></span>Cảm xúc</summary>
+      <div class="songs"><ol aria-label="Cảm xúc"><li><span>#26</span>Sáng bận, tối mệt</li><li><span>#27</span>Xin lỗi!</li><li><span>#28</span>Cố lên!</li><li><span>#29</span>Ăn cơm chưa?</li><li><span>#30</span>Mình nói được tiếng Trung rồi!</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/du-lich.png" alt=""></span>Du lịch Trung Quốc</summary>
+      <div class="songs"><ol aria-label="Du lịch Trung Quốc"><li><span>#31</span>Cho mình</li><li><span>#32</span>Đừng cho cay</li><li><span>#33</span>Thích quá đi!</li><li><span>#34</span>Mật khẩu là gì?</li><li><span>#35</span>Một tấm vé</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/di-lam.png" alt=""></span>Đi làm</summary>
+      <div class="songs"><ol aria-label="Đi làm"><li><span>#36</span>Chào sếp</li><li><span>#37</span>Sao lại họp nữa?</li><li><span>#38</span>Gửi rồi nha</li><li><span>#39</span>Tiền tăng ca đâu?</li><li><span>#40</span>Vất vả rồi!</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/tet.png" alt=""></span>Tết và lời chúc</summary>
+      <div class="songs"><ol aria-label="Tết và lời chúc"><li><span>#41</span>Chúc mừng năm mới</li><li><span>#42</span>Chúc phát tài</li><li><span>#43</span>Năm mới, mình muốn</li><li><span>#44</span>Chúc bạn</li><li><span>#45</span>Về nhà ăn Tết</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/co-trang.png" alt=""></span>Phim cổ trang</summary>
+      <div class="songs"><ol aria-label="Phim cổ trang"><li><span>#46</span>Mời dùng trà!</li><li><span>#47</span>Trẫm biết rồi!</li><li><span>#48</span>Ta không tin!</li><li><span>#49</span>Ta thề!</li><li><span>#50</span>Bảo trọng!</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/tha-thinh.png" alt=""></span>Thả thính</summary>
+      <div class="songs"><ol aria-label="Thả thính"><li><span>#51</span>Bạn còn đó không?</li><li><span>#52</span>Nhớ bạn nhất</li><li><span>#53</span>Bạn dễ thương quá!</li><li><span>#54</span>Chúc ngủ ngon</li><li><span>#55</span>Làm bạn của mình nhé</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/han-viet.png" alt=""></span>Từ bạn biết sẵn</summary>
+      <div class="songs"><ol aria-label="Từ bạn biết sẵn"><li><span>#56</span>Bạn rất nỗ lực!</li><li><span>#57</span>Quán quân!</li><li><span>#58</span>Hoàn thành rồi!</li><li><span>#59</span>Mình quyết định!</li><li><span>#60</span>Bạn là thế giới của mình</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/an-lau.png" alt=""></span>Đi ăn lẩu</summary>
+      <div class="songs"><ol aria-label="Đi ăn lẩu"><li><span>#61</span>Hôm nay ăn lẩu</li><li><span>#62</span>Mình lấy hơi cay</li><li><span>#63</span>Thêm một phần</li><li><span>#64</span>Mình no rồi</li><li><span>#65</span>Ai mời đây?</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/mua-online.png" alt=""></span>Mua hàng trên mạng</summary>
+      <div class="songs"><ol aria-label="Mua hàng trên mạng"><li><span>#66</span>Còn hàng không?</li><li><span>#67</span>Miễn phí giao hàng</li><li><span>#68</span>Khi nào gửi hàng?</li><li><span>#69</span>Hàng tới rồi!</li><li><span>#70</span>Trả hàng, đổi hàng</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/gia-dinh.png" alt=""></span>Gia đình</summary>
+      <div class="songs"><ol aria-label="Gia đình"><li><span>#71</span>Con về rồi!</li><li><span>#72</span>Anh chị em</li><li><span>#73</span>Nhà bạn mấy người?</li><li><span>#74</span>Ai thương mình nhất?</li><li><span>#75</span>Nhớ nhà</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/that-tinh.png" alt=""></span>Thất tình</summary>
+      <div class="songs"><ol aria-label="Thất tình"><li><span>#76</span>Chia tay đi</li><li><span>#77</span>Đừng đi</li><li><span>#78</span>Mình ổn mà</li><li><span>#79</span>Mình quên bạn rồi</li><li><span>#80</span>Bắt đầu lại</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/than-tuong.png" alt=""></span>Thần tượng</summary>
+      <div class="songs"><ol aria-label="Thần tượng"><li><span>#81</span>Mình hâm mộ bạn</li><li><span>#82</span>Xin chữ ký</li><li><span>#83</span>Cùng hát nào</li><li><span>#84</span>Mình yêu các bạn</li><li><span>#85</span>Hẹn lần sau</li></ol></div>
+    </details></li>
+<li><details name="albums">
+      <summary><span class="sleeve"><img loading="lazy" width="130" height="130" src="home/nghe-khong-hieu.png" alt=""></span>Nghe không hiểu</summary>
+      <div class="songs"><ol aria-label="Nghe không hiểu"><li><span>#86</span>Nghe không hiểu</li><li><span>#87</span>Nói lại giúp mình</li><li><span>#88</span>Nói chậm thôi</li><li><span>#89</span>Nghĩa là gì?</li><li><span>#90</span>Đang học tiếng Trung</li></ol></div>
+    </details></li></ul>
+        <button class="more" type="button" hidden aria-expanded="false" aria-controls="albums">Xem cả 18 album</button>
+      </div>
+    </section>
+    <section class="faq wrap" id="hoi-dap">
+      <h2>Câu hỏi thường gặp</h2>
+      <details><summary>Chưa biết chữ Hán có học được không?</summary><p>Có. Bạn có thể bắt đầu với album Làm quen. Mỗi câu tiếng Trung đều có nghĩa tiếng Việt và pinyin, cách ghi âm tiếng Trung bằng chữ cái La-tinh.</p></details>
+      <details><summary>Bạn có thể học miễn phí những gì?</summary><p>Bạn được học trọn 5 bài của chương 1, dùng Ôn từ và nghe thử phần đầu của mọi bài hát. Bạn không cần tạo tài khoản. Ứng dụng không có quảng cáo.</p></details>
+      <details><summary>Dualody Pro có gì thêm và giá bao nhiêu?</summary><p>Pro mở phần bài tập của 85 bài còn lại, cho phép nghe Playlist khi tắt màn hình và mở thêm đồ trang trí phòng cho capybara.</p><p>Tại Việt Nam, gói tháng là 119.000 ₫, gói năm là 599.000 ₫. Cả hai tự gia hạn cho đến khi bạn hủy. Gói trọn đời trả một lần 1.499.000 ₫. Bạn có thể xem giá hiện hành trên <a href="https://apps.apple.com/vn/app/id6845644895">App Store</a> trước khi mua.</p></details>
+      <details><summary>Có thể học khi không có mạng không?</summary><p>Có. Bài hát, giọng đọc và bài tập có sẵn trên máy. Bạn cần kết nối mạng khi dùng nhận dạng giọng nói, mua Pro hoặc khôi phục giao dịch.</p></details>
+      <details><summary>Làm sao nghe lại những bài đã học?</summary><p>Mở Playlist để nghe trọn bài theo album. Nếu chỉ muốn hát lại một đoạn ngắn hoặc khám phá bài mới, bạn có thể lướt Reels.</p></details>
+      <details id="android"><summary>Dualody đã có trên Android chưa?</summary><p>Bản Android đang được phát triển. Khi có thể tải về, bạn sẽ thấy đường dẫn Google Play ngay trên trang này.</p></details>
+      <p>Bạn cần trợ giúp thêm? <a href="support.html">Xem hướng dẫn và liên hệ</a></p>
+    </section>
+    <section id="tai">
+      <img src="home/wave.png" width="175" height="175" loading="lazy" alt="">
+      <h2>Cùng hát bài đầu tiên nào!</h2>
+      <div class="stores">
+    <a class="apple" href="https://apps.apple.com/vn/app/id6845644895"><svg aria-hidden="true"><use href="#apple"/></svg><span>Tải về trên<strong>App Store</strong></span></a>
+    <span class="google">
+      <svg aria-hidden="true"><use href="#play-store"/></svg><span>Sắp có trên<strong>Google Play</strong></span>
+    </span>
+  </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Dualody Studio</span>
+    <a href="support.html">Trợ giúp</a><a href="privacy.html">Chính sách bảo mật</a><a href="terms.html">Điều khoản sử dụng</a>
+    <a href="mailto:dualody.app@gmail.com">dualody.app@gmail.com</a>
+  </footer>
+  <script type="application/json" id="tracks">[{"id":"dt-01","title":"Xin chào","duration":16.88,"cues":[[0.8,0,2.02,2.69],[2.89,1,4.15,5.21],[5.28,2,6.51,7.39],[7.7,3,8.92,9.81],[10.75,4,12.47,14.39],[14.655,0,14.655,15.03],[15.03,0,15.03,16],[16.45,0,16.45,16.73]],"lines":[["Chào bạn","你好",[["nǐ",3],["hǎo",3]]],["Chào mọi người","大家好",[["dà",4],["jiā",1],["hǎo",3]]],["Chào buổi sáng","早上好",[["zǎo",3],["shang",0],["hǎo",3]]],["Bạn khỏe không?","你好吗?",[["nǐ",3],["hǎo",3],["ma",0]]],["… Thôi, tạm biệt!","再见",[["zài",4],["jiàn",4]]]]},{"id":"dt-03","title":"Mình là ai?","duration":18.47,"cues":[[0.05,0,0.69,2.27],[2.74,1,3.43,5.07],[5.43,2,6.145,7.81],[8.095,3,9.5,10.55],[10.81,4,12.855,13.81],[13.895,3,13.895,14.955],[15.005,3,15.005,16.22],[16.27,4,16.27,18.38]],"lines":[["Mình là người Việt Nam","我是越南人",[["wǒ",3],["shì",4],["Yuè",4],["nán",2],["rén",2]]],["Mình là người tốt","我是好人",[["wǒ",3],["shì",4],["hǎo",3],["rén",2]]],["Mình là bạn của bạn","我是你朋友",[["wǒ",3],["shì",4],["nǐ",3],["péng",2],["you",0]]],["Mình là ai?","我是谁?",[["wǒ",3],["shì",4],["shéi",2]]],["Mình là… capybara!","我是水豚",[["wǒ",3],["shì",4],["shuǐ",3],["tún",2]]]]},{"id":"dt-05","title":"Mình muốn","duration":46.083,"cues":[[4.16,0,8.39,9.84],[10.366,1,16.801,18.436],[20.26,2,22.426,24.44],[24.505,3,26.395,28.21],[29.22,4,33.42,35.76],[42.62,4,42.62,45.27]],"lines":[["Mình muốn ăn","我想吃",[["wǒ",3],["xiǎng",3],["chī",1]]],["Mình muốn uống","我想喝",[["wǒ",3],["xiǎng",3],["hē",1]]],["Mình muốn đi ngủ","我想睡觉",[["wǒ",3],["xiǎng",3],["shuì",4],["jiào",4]]],["Còn bạn muốn làm gì?","你想做什么?",[["nǐ",3],["xiǎng",3],["zuò",4],["shén",2],["me",0]]],["Mình… nhớ bạn","我想你",[["wǒ",3],["xiǎng",3],["nǐ",3]]]]}]</script>
 </body>
 </html>
