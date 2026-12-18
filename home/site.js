@@ -1,3 +1,14 @@
+// The App Store links carry an App Store Connect campaign (`ct`): "web" as built, or the channel a link in a bio names
+// in this page's address (dualody.app/?c=tt-capy), so App Analytics > Campaigns tells the channels apart.
+const campaign = new URLSearchParams(location.search).get('c');
+if (campaign && /^[a-z0-9-]{1,40}$/.test(campaign)) {
+  for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {
+    const url = new URL(link.href);
+    url.searchParams.set('ct', campaign);
+    link.href = url.href;
+  }
+}
+
 const find = selector => document.querySelector(selector);
 const albums = find('.albums');
 const more = find('.more');
