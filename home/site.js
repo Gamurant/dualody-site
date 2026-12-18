@@ -1,11 +1,10 @@
 // The App Store links carry an App Store Connect campaign (`ct`): "web" as built, or the channel a link in a bio names
 // in this page's address (dualody.app/?c=tt-capy), so App Analytics > Campaigns tells the channels apart.
-const campaign = new URLSearchParams(location.search).get('c');
-if (campaign && /^[a-z0-9-]{1,40}$/.test(campaign)) {
+// A browser too old for it keeps "web" and runs the rest of the page.
+const campaign = (location.search.match(/[?&]c=([a-z0-9-]{1,40})(?:&|$)/) || [])[1];
+if (campaign) {
   for (const link of document.querySelectorAll('a[href*="apps.apple.com"]')) {
-    const url = new URL(link.href);
-    url.searchParams.set('ct', campaign);
-    link.href = url.href;
+    link.href = link.href.replace(/([?&]ct=)[^&]*/, '$1' + campaign);
   }
 }
 
@@ -82,7 +81,7 @@ function renderTime() {
     lineIndex = -1;
     return;
   }
-  const cue = track.cues.findLast(([start]) => start <= t);
+  const cue = [...track.cues].reverse().find(([start]) => start <= t);
   const nextLine = cue ? cue[1] : 0;
   lyric.classList.toggle('sing-vi', Boolean(cue && t < cue[2]));
   lyric.classList.toggle('sing-zh', Boolean(cue && t >= cue[2] && t < cue[3]));
