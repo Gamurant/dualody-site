@@ -1,0 +1,61 @@
+{
+ "base": "https://dualody.app/reels/",
+ "clips": [
+  {
+   "id": "tm-10-cau",
+   "by": "thuy-minh",
+   "title": "Bạn nói được mấy câu tiếng Trung?",
+   "song": "dt-01",
+   "seconds": 64.4
+  },
+  {
+   "id": "cb-bong-den",
+   "by": "capybara",
+   "title": "Đi chơi với cặp đôi",
+   "song": null,
+   "seconds": 60.75
+  },
+  {
+   "id": "tm-mac-ca",
+   "by": "thuy-minh",
+   "title": "Mặc cả khi đi Trung Quốc",
+   "song": "dt-17",
+   "seconds": 34.47
+  },
+  {
+   "id": "tm-dong-nghiep",
+   "by": "thuy-minh",
+   "title": "Gọi người trong công ty bằng tiếng Trung",
+   "song": "st-36",
+   "seconds": 47.4
+  },
+  {
+   "id": "cb-banh-bao",
+   "by": "capybara",
+   "title": "Gọi ba cái, họ đưa tám cái",
+   "song": null,
+   "seconds": 43.98
+  },
+  {
+   "id": "tm-10-cau-2",
+   "by": "thuy-minh",
+   "title": "Mười câu tiếng Trung, phần 2",
+   "song": "dt-06",
+   "seconds": 64.6
+  },
+  {
+   "id": "tm-cong-ty-trung",
+   "by": "thuy-minh",
+   "title": "Đi làm công ty Trung",
+   "song": "st-37",
+   "seconds": 64.7
+  },
+  {
+   "id": "tm-phim-trung",
+   "by": "thuy-minh",
+   "title": "Xem phim Trung nhiều",
+   "song": "st-47",
+   "seconds": 68.95
+  }
+ ]
+}
