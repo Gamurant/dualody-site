@@ -2,6 +2,14 @@
  "base": "https://dualody.app/reels/",
  "clips": [
   {
+   "id": "tm-chuc-nam-moi",
+   "by": "thuy-minh",
+   "title": "Chúc Tết và đón năm mới",
+   "song": null,
+   "seconds": 73.17,
+   "added": "2026-12-31"
+  },
+  {
    "id": "cb-do-tai",
    "by": "capybara",
    "title": "Đố tai: nghe thanh điệu tiếng Trung",
